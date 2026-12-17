@@ -178,5 +178,18 @@ The proposed approach aims to:
 - Support broader data quality objectives through a structured enrichment process.
 
 ---
+## 11. Copyright and Intellectual Property
+
+Copyright © 2026 Ivana Pop. All rights reserved.
+
+This repository contains original project documentation, research materials, analytical frameworks, data-quality assessment materials, and independently developed project concepts and methodologies created by the author.
+
+The original written materials, documentation, and other copyrightable content are protected by applicable copyright laws.
+
+No license is granted to reproduce, redistribute, commercially exploit, or present the author's original materials as one's own without prior written permission.
+
+The public availability of this repository does not constitute a transfer or waiver of the author's intellectual property rights.
+
+AI tools were used as technical development assistance, as transparently disclosed in this documentation.
 
 *Strategic Client-Data Gap Enrichment — Targeted Precision Research for High-Demand Client Accounts.*
